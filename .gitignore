@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Data & Cache
+cache/
+*.gpx
+*.svg
+!st.svg
+
+# OS
+.DS_Store

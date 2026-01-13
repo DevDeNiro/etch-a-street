@@ -1,0 +1,10 @@
+osmnx
+networkx
+svgpathtools
+gpxpy
+numpy
+shapely
+scipy
+geopandas
+matplotlib
+scikit-learn
